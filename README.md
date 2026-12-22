@@ -29,6 +29,7 @@ A collection of Data Structures and Algorithms problems solved from LeetCode usi
 | [0088-merge-sorted-array](https://github.com/Aishik-2005/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Aishik-2005/DSA/tree/master/0189-rotate-array) |
 | [0347-top-k-frequent-elements](https://github.com/Aishik-2005/DSA/tree/master/0347-top-k-frequent-elements) |
+| [0739-daily-temperatures](https://github.com/Aishik-2005/DSA/tree/master/0739-daily-temperatures) |
 ## Hash Table
 |  |
 | ------- |
@@ -167,6 +168,7 @@ A collection of Data Structures and Algorithms problems solved from LeetCode usi
 | [0144-binary-tree-preorder-traversal](https://github.com/Aishik-2005/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Aishik-2005/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/Aishik-2005/DSA/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/Aishik-2005/DSA/tree/master/0739-daily-temperatures) |
 ## Greedy
 |  |
 | ------- |
@@ -251,6 +253,7 @@ A collection of Data Structures and Algorithms problems solved from LeetCode usi
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Aishik-2005/DSA/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/Aishik-2005/DSA/tree/master/0739-daily-temperatures) |
 ## Trie
 |  |
 | ------- |
